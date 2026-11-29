@@ -35,7 +35,7 @@ DATASETS_INFO = {
         "use_gdown": True,
     },
     "lincs_full": {
-        "url": "https://f003.backblazeb2.com/file/chemCPA-datasets/lincs_full.h5ad.gz",
+        "url": "https://zenodo.org/records/24660655/files/lincs_full.h5ad.gz",
         "relative_path": "datasets/lincs_full.h5ad",
         "is_gzip": True,
         "is_tar": False,
