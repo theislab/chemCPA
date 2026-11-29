@@ -51,10 +51,10 @@ python raw_data/dataset.py --dataset <dataset_name>
 ```
 
 or you may use the following links:
-- [weight checkpoints](https://f003.backblazeb2.com/file/chemCPA-models/chemCPA_models.zip)
-- [hyperparameter configuration](https://f003.backblazeb2.com/file/chemCPA-models/finetuning_num_genes.json)
+- [weight checkpoints](https://zenodo.org/records/24660655/files/chemCPA_models.zip)
+- [hyperparameter configuration](https://zenodo.org/records/24660655/files/finetuning_num_genes.json)
 - [raw datasets](https://dl.fbaipublicfiles.com/dlp/cpa_binaries.tar)
-- [processed datasets](https://f003.backblazeb2.com/file/chemCPA-datasets/)
+- [processed datasets](https://zenodo.org/records/24660655)
 - [embeddings](https://drive.google.com/drive/folders/1KzkhYptcW3uT3j4GQpDdAC1DXEuXe49J?usp=share_link)
 
 Some of the notebooks use a *drugbank_all.csv* file, which can be downloaded from [here](https://go.drugbank.com/) (registration needed).

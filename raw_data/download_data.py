@@ -92,7 +92,7 @@ def download_files(force_redownload=False):
          "datasets/adata_biolord_split_30.h5ad", False, False),
         ("https://drive.google.com/uc?export=download&id=1oV2o5dVEVE3OwBVZzuuJTXuaamZJeFL9",
          "embeddings/rdkit/data/embeddings/rdkit2D_embedding_biolord.parquet", False, False),
-        ("https://f003.backblazeb2.com/file/chemCPA-datasets/lincs_full.h5ad.gz",
+        ("https://zenodo.org/records/24660655/files/lincs_full.h5ad.gz",
          "datasets/lincs_full.h5ad", True, False),
         ("https://dl.fbaipublicfiles.com/dlp/cpa_binaries.tar",
          "binaries/cpa_binaries.tar", False, True),
